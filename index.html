@@ -345,9 +345,42 @@
       *{animation:none!important;transition:none!important}
       html{scroll-behavior:auto}
     }
+
+    /* ---------- SITE NAVIGATION ---------- */
+    .site-nav{
+      position:absolute;top:0;left:0;right:0;z-index:5;
+      width:min(1200px,90%);margin:auto;padding:22px 0;
+      display:flex;align-items:center;justify-content:space-between;gap:18px;
+    }
+    .site-brand{color:#f0ecff;text-decoration:none;font-weight:800;font-size:20px;letter-spacing:-.4px}
+    .site-nav-links{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+    .site-nav-links a{
+      color:var(--silver-2);text-decoration:none;font-size:13px;
+      padding:8px 14px;border:1px solid transparent;border-radius:999px;
+      transition:all .25s var(--ease)
+    }
+    .site-nav-links a:hover,.site-nav-links a.active{
+      color:#fff;border-color:var(--line-strong);background:rgba(216,212,232,.06)
+    }
+    @media(max-width:560px){
+      .site-nav{align-items:flex-start;padding-top:16px}
+      .site-brand{font-size:17px}
+      .site-nav-links{gap:2px}
+      .site-nav-links a{font-size:12px;padding:7px 9px}
+    }
+
   </style>
 </head>
 <body>
+
+  <nav class="site-nav" aria-label="ניווט ראשי">
+    <a class="site-brand" href="index.html">SongMaster</a>
+    <div class="site-nav-links">
+      <a href="index.html" class="active">יצירת שיר</a>
+      <a href="works.html">עבודות לדוגמה</a>
+    </div>
+  </nav>
+
   <header class="hero">
     <div class="hero-grid" aria-hidden="true"></div>
     <div class="hero-inner">

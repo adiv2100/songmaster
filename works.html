@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0e0a1a">
+  <meta name="description" content="דוגמאות לתהליך יצירת שיר אישי ב-SongMaster: מהבקשה המקורית ועד לשיר שהופק.">
+  <title>עבודות לדוגמה | SongMaster</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@200;300;400;500;700;900&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#0e0a1a;--bg-2:#15102a;--bg-3:#1c1535;
+      --silver:#d8d4e8;--silver-2:#a8a2c0;--silver-3:#6f6a88;
+      --purple:#8b7ae0;--purple-2:#b8a9f0;--line:rgba(216,212,232,.14);
+      --line-strong:rgba(216,212,232,.28);--radius:16px;
+      --ease:cubic-bezier(.22,.61,.36,1);
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{
+      margin:0;min-height:100vh;background:var(--bg);color:var(--silver);
+      font-family:"Heebo",Arial,sans-serif;line-height:1.65;-webkit-font-smoothing:antialiased;
+      background-image:radial-gradient(900px 560px at 80% -10%,rgba(139,122,224,.18),transparent 58%),
+        radial-gradient(700px 480px at 0% 20%,rgba(91,75,158,.14),transparent 55%);
+      background-attachment:fixed;
+    }
+    a{color:inherit}
+    .nav{width:min(1120px,90%);margin:auto;padding:22px 0;display:flex;justify-content:space-between;align-items:center;gap:16px}
+    .brand{font-size:20px;font-weight:900;color:#f0ecff;text-decoration:none}
+    .nav-links{display:flex;gap:8px;flex-wrap:wrap}
+    .nav-links a{font-size:13px;color:var(--silver-2);text-decoration:none;padding:8px 14px;border:1px solid transparent;border-radius:999px}
+    .nav-links a:hover,.nav-links a.active{color:#fff;border-color:var(--line-strong);background:rgba(216,212,232,.06)}
+    .wrap{width:min(1000px,90%);margin:auto;padding:64px 0 100px}
+    .eyebrow{color:var(--purple-2);font-size:12px;letter-spacing:3px;font-weight:500}
+    h1{font-size:clamp(38px,6vw,66px);line-height:1.08;font-weight:200;letter-spacing:-1.8px;margin:16px 0}
+    h1 strong{font-weight:900;background:linear-gradient(135deg,#f0ecff,var(--purple-2),var(--purple));-webkit-background-clip:text;background-clip:text;color:transparent}
+    .intro{color:var(--silver-2);font-size:16px;font-weight:300;max-width:650px;margin:0 0 42px}
+    .work-card{border:1px solid var(--line-strong);border-radius:20px;overflow:hidden;background:rgba(28,21,53,.62);box-shadow:0 30px 80px rgba(0,0,0,.28)}
+    .card-top{padding:28px 30px 22px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:flex-start;gap:16px;flex-wrap:wrap}
+    .tag{display:inline-flex;border:1px solid rgba(184,169,240,.35);background:rgba(139,122,224,.10);color:var(--purple-2);padding:5px 12px;border-radius:999px;font-size:12px}
+    h2{margin:10px 0 4px;font-size:27px;color:#fff}
+    .subtitle{color:var(--silver-2);font-size:14px}
+    .sample-label{color:var(--silver-3);font-size:12px}
+    .card-body{padding:30px;display:grid;grid-template-columns:1fr 1fr;gap:24px}
+    .panel{border:1px solid var(--line);background:rgba(14,10,26,.42);border-radius:14px;padding:22px}
+    .panel h3{margin:0 0 18px;color:var(--purple-2);font-size:18px}
+    .details{display:grid;gap:12px;margin:0}
+    .detail{display:grid;grid-template-columns:110px 1fr;gap:10px;padding-bottom:10px;border-bottom:1px solid rgba(216,212,232,.08)}
+    .detail:last-child{border:0;padding:0}
+    dt{color:var(--silver-3);font-size:13px}
+    dd{margin:0;color:var(--silver);font-size:14px}
+    .story{color:var(--silver-2);font-size:14px;line-height:1.9;margin:16px 0 0}
+    .song-art{
+      min-height:190px;border-radius:12px;margin-bottom:18px;display:grid;place-items:center;text-align:center;
+      background:radial-gradient(circle at 50% 35%,rgba(184,169,240,.28),transparent 55%),
+        linear-gradient(135deg,#241a42,#120e20 70%);
+      border:1px solid rgba(184,169,240,.2);position:relative;overflow:hidden;
+    }
+    .song-art:before,.song-art:after{content:"";position:absolute;border:1px solid rgba(184,169,240,.18);border-radius:50%;width:190px;height:190px}
+    .song-art:after{width:240px;height:240px}
+    .note{font-size:42px;color:var(--purple-2);position:relative;z-index:1;text-shadow:0 0 25px rgba(139,122,224,.7)}
+    .art-caption{position:relative;z-index:1;color:#f0ecff;font-size:13px;margin-top:4px}
+    .song-title{font-size:21px;color:#fff;font-weight:700;margin:0 0 4px}
+    .song-meta{font-size:13px;color:var(--silver-3);margin-bottom:16px}
+    .audio-player{border:1px solid var(--line-strong);border-radius:12px;padding:14px;background:rgba(216,212,232,.035)}
+    .audio-player audio{display:block;width:100%;height:42px;accent-color:var(--purple)}
+    .audio-caption{color:var(--silver-2);font-size:12px;margin-top:9px;text-align:center}
+    .audio-placeholder strong{display:block;color:var(--purple-2);margin-bottom:4px}
+    .cta{margin-top:28px;text-align:center}
+    .cta p{color:var(--silver-2);margin:0 0 16px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;border-radius:12px;padding:13px 24px;background:linear-gradient(135deg,#f0ecff,var(--purple-2),var(--purple));color:#1a1230;font-weight:700;font-size:14px;box-shadow:0 8px 28px rgba(139,122,224,.25);transition:transform .2s}
+    .btn:hover{transform:translateY(-2px)}
+    footer{text-align:center;padding:28px 5%;border-top:1px solid var(--line);color:var(--silver-3);font-size:13px}
+    @media(max-width:720px){.wrap{padding-top:38px}.card-body{grid-template-columns:1fr;padding:18px}.card-top{padding:22px 18px}.detail{grid-template-columns:95px 1fr}.nav{align-items:flex-start}.brand{font-size:17px}}
+  </style>
+</head>
+<body>
+  <nav class="nav" aria-label="ניווט ראשי">
+    <a class="brand" href="index.html">SongMaster</a>
+    <div class="nav-links">
+      <a href="index.html">יצירת שיר</a>
+      <a href="works.html" class="active">עבודות לדוגמה</a>
+    </div>
+  </nav>
+
+  <main class="wrap">
+    <span class="eyebrow">מהסיפור אל השיר</span>
+    <h1>עבודות <strong>לדוגמה</strong></h1>
+    <p class="intro">כאן תוכלו לראות איך פרטים, זיכרונות ורעיונות הופכים לשיר אישי. בכל עבודה מוצגים הבקשה שממנה התחלנו והשיר שנוצר בעקבותיה.</p>
+
+    <article class="work-card">
+      <header class="card-top">
+        <div>
+          <span class="tag">יום הולדת · בלדה מרגשת</span>
+          <h2>שיר ליום הולדת 60</h2>
+          <div class="subtitle">דוגמה לתהליך: מהבקשה המקורית ועד לתוצאה המוזיקלית</div>
+        </div>
+        <span class="sample-label">עבודת הדגמה – תוכן להמחשה</span>
+      </header>
+
+      <div class="card-body">
+        <section class="panel" aria-labelledby="request-title">
+          <h3 id="request-title">01 · הבקשה המקורית</h3>
+          <dl class="details">
+            <div class="detail"><dt>אירוע</dt><dd>יום הולדת 60</dd></div>
+            <div class="detail"><dt>סגנון מוזיקלי</dt><dd>פופ ישראלי עם נגיעה של בלדה</dd></div>
+            <div class="detail"><dt>ביצוע</dt><dd>זמרת</dd></div>
+            <div class="detail"><dt>אווירה</dt><dd>מרגשת, חמה ואופטימית</dd></div>
+            <div class="detail"><dt>הקדשה</dt><dd>לאמא האהובה</dd></div>
+          </dl>
+          <p class="story"><strong>הסיפור:</strong> אמא שתמיד דואגת למשפחה, מחברת את כולם, מעניקה אהבה בלי חשבון, ואוספת סביב השולחן את הרגעים הקטנים שהופכים לזיכרונות גדולים.</p>
+        </section>
+
+        <section class="panel" aria-labelledby="song-title">
+          <h3 id="song-title">02 · השיר שהופק</h3>
+          <div class="song-art" role="img" aria-label="עטיפת הדגמה מופשטת בגווני סגול">
+            <div><div class="note">♫</div><div class="art-caption">SONGMASTER · A SONG FROM THE HEART</div></div>
+          </div>
+          <p class="song-title">האור שתמיד נשאר</p>
+          <div class="song-meta">שיר אישי · עברית · זמרת</div>
+          <div class="audio-player">
+            <audio controls preload="metadata" aria-label="השיר האור שתמיד נשאר">
+              <source src="The_Light_Remains.mp3" type="audio/mpeg">
+              הדפדפן שלך אינו תומך בניגון אודיו.
+            </audio>
+            <div class="audio-caption">להאזנה לשיר המלא</div>
+          </div>
+        </section>
+      </div>
+    </article>
+
+    <div class="cta">
+      <p>גם לכם יש סיפור שהייתם רוצים להפוך לשיר?</p>
+      <a class="btn" href="index.html#create">מתחילים ליצור שיר אישי</a>
+    </div>
+  </main>
+
+  <footer>SongMaster · כל אדם הוא סיפור. לכל סיפור מגיע שיר.</footer>
+</body>
+</html>
