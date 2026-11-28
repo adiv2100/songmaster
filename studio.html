@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0e0a1a">
+  <meta name="description" content="יש לכם שיר אישי? בואו להקליט אותו בקול שלכם באולפן ולהפוך אותו למזכרת שנשארת לתמיד.">
+  <title>מקליטים את השיר שלכם באולפן | SongMaster</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@200;300;400;500;700;900&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#0e0a1a;--bg2:#15102a;--bg3:#1c1535;--silver:#d8d4e8;--silver2:#a8a2c0;--silver3:#6f6a88;--purple:#8b7ae0;--purple2:#b8a9f0;--line:rgba(216,212,232,.14);--lineStrong:rgba(216,212,232,.28);--radius:18px;--ease:cubic-bezier(.22,.61,.36,1)}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}
+    body{margin:0;background:var(--bg);color:var(--silver);font-family:"Heebo",Arial,sans-serif;line-height:1.7;-webkit-font-smoothing:antialiased;background-image:radial-gradient(1000px 600px at 80% -10%,rgba(139,122,224,.18),transparent 55%),radial-gradient(800px 500px at 0% 10%,rgba(91,75,158,.15),transparent 50%);background-attachment:fixed}
+    a{color:inherit}.nav{width:min(1200px,90%);margin:auto;padding:22px 0;display:flex;align-items:center;justify-content:space-between;gap:18px}.brand{color:#f0ecff;text-decoration:none;font-size:20px;font-weight:900;letter-spacing:-.4px}.nav-links{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.nav-links a{color:var(--silver2);text-decoration:none;font-size:13px;padding:8px 13px;border:1px solid transparent;border-radius:999px;transition:.25s}.nav-links a:hover,.nav-links a.active{color:#fff;border-color:var(--lineStrong);background:rgba(216,212,232,.06)}
+    .hero{width:min(1200px,90%);margin:auto;min-height:590px;padding:76px 0 90px;display:grid;grid-template-columns:1.08fr .92fr;align-items:center;gap:60px;position:relative}.eyebrow{display:inline-flex;align-items:center;gap:12px;color:var(--purple2);font-size:12px;letter-spacing:2.5px;font-weight:500}.eyebrow:before{content:"";width:36px;height:1px;background:var(--purple2)}h1{font-size:clamp(42px,6vw,76px);font-weight:200;line-height:1.04;letter-spacing:-2px;margin:22px 0}.gradient{font-weight:900;background:linear-gradient(135deg,#f0ecff,var(--purple2),var(--purple));-webkit-background-clip:text;background-clip:text;color:transparent}.hero-copy{font-size:18px;color:var(--silver2);font-weight:300;max-width:610px;margin:0 0 32px}.actions{display:flex;gap:13px;flex-wrap:wrap}.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;text-decoration:none;border-radius:13px;padding:14px 25px;font-size:14px;font-weight:700;transition:transform .25s,box-shadow .25s}.btn:hover{transform:translateY(-2px)}.primary{background:linear-gradient(135deg,#f0ecff,var(--purple2),var(--purple));color:#1a1230;box-shadow:0 9px 30px rgba(139,122,224,.3)}.secondary{border:1px solid var(--lineStrong);background:rgba(216,212,232,.04);color:var(--silver)}
+    .studio-visual{min-height:390px;display:grid;place-items:center;position:relative}.studio-photo{display:block;width:100%;max-width:560px;aspect-ratio:4/5;max-height:570px;object-fit:cover;object-position:center;border-radius:24px;border:1px solid rgba(184,169,240,.38);box-shadow:0 24px 80px rgba(0,0,0,.42),0 0 45px rgba(139,122,224,.2)}
+    .section{width:min(1080px,90%);margin:auto;padding:76px 0}.section-head{text-align:center;margin-bottom:38px}.kicker{color:var(--purple2);font-size:12px;letter-spacing:3px}.section h2{font-size:clamp(29px,4vw,44px);font-weight:200;line-height:1.2;margin:10px 0;color:#fff}.section-head p{color:var(--silver2);font-weight:300;margin:0}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:var(--line)}.step{background:rgba(21,16,42,.92);padding:30px 27px;min-height:205px}.num{font-size:42px;line-height:1;color:var(--silver3);font-weight:200;margin-bottom:18px}.step h3{color:#fff;margin:0 0 8px;font-size:19px}.step p{color:var(--silver2);font-size:14px;font-weight:300;margin:0}
+    .experience{display:grid;grid-template-columns:.9fr 1.1fr;gap:28px;align-items:stretch}.quote-panel,.list-panel{border:1px solid var(--lineStrong);border-radius:var(--radius);background:rgba(28,21,53,.52);padding:32px}.quote-panel{display:flex;flex-direction:column;justify-content:center;background:radial-gradient(circle at 80% 10%,rgba(139,122,224,.18),transparent 60%),rgba(28,21,53,.52)}.quote-mark{font-size:48px;color:var(--purple2);line-height:1}.quote-panel h3{font-size:25px;color:#fff;line-height:1.35;margin:8px 0 12px}.quote-panel p{color:var(--silver2);font-weight:300;margin:0}.list-panel h3{color:#fff;margin:0 0 18px;font-size:20px}.benefits{list-style:none;padding:0;margin:0;display:grid;gap:15px}.benefits li{display:flex;align-items:flex-start;gap:12px;color:var(--silver2);font-size:14px}.check{flex:0 0 25px;width:25px;height:25px;border-radius:50%;display:grid;place-items:center;background:rgba(139,122,224,.15);color:var(--purple2);font-weight:700}
+    .note-box{margin-top:22px;padding:18px 20px;border:1px solid var(--line);border-radius:13px;background:rgba(216,212,232,.025);color:var(--silver3);font-size:13px}
+    .cta{width:min(1000px,90%);margin:0 auto 80px;padding:50px 30px;text-align:center;border:1px solid var(--lineStrong);border-radius:22px;background:radial-gradient(600px 300px at 50% 0%,rgba(139,122,224,.17),transparent 70%),rgba(28,21,53,.55)}.cta h2{font-size:clamp(29px,4vw,43px);font-weight:200;color:#fff;margin:0 0 10px}.cta p{color:var(--silver2);font-weight:300;margin:0 auto 24px;max-width:650px}.cta-small{font-size:12px;color:var(--silver3);margin-top:14px!important}.footer{text-align:center;padding:30px 5%;border-top:1px solid var(--line);color:var(--silver3);font-size:13px}
+    @media(max-width:820px){.hero{grid-template-columns:1fr;text-align:center;gap:25px;padding-top:55px}.hero-copy{margin-inline:auto}.actions{justify-content:center}.studio-visual{min-height:310px}.steps{grid-template-columns:1fr}.step{min-height:0}.experience{grid-template-columns:1fr}}
+    @media(max-width:560px){.nav{align-items:flex-start;padding:16px 0}.brand{font-size:17px}.nav-links{gap:2px}.nav-links a{font-size:12px;padding:7px 8px}.hero{padding-top:38px}.hero-copy{font-size:16px}.section{padding:55px 0}.quote-panel,.list-panel{padding:24px}.cta{padding:38px 20px;margin-bottom:55px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+  </style>
+</head>
+<body>
+  <nav class="nav" aria-label="ניווט ראשי">
+    <a class="brand" href="index.html">SongMaster</a>
+    <div class="nav-links">
+      <a href="index.html">יצירת שיר</a>
+      <a href="works.html">עבודות לדוגמה</a>
+      <a href="studio.html" class="active">הקלטה באולפן</a>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div>
+      <span class="eyebrow">הפעם אתם הכוכבים</span>
+      <h1>השיר נכתב בשבילכם.<br><span class="gradient">עכשיו תשירו אותו.</span></h1>
+      <p class="hero-copy">יש לכם שיר אישי שנוצר במיוחד עבורכם? אפשר לקחת אותו צעד אחד קדימה, להגיע לאולפן הקלטות ולבצע אותו בקול שלכם. חוויה אישית ומרגשת, ומזכרת שתישאר אתכם הרבה אחרי שהאירוע יסתיים.</p>
+      <div class="actions">
+        <a class="btn primary" href="#contact">אני רוצה להקליט באולפן</a>
+        <a class="btn secondary" href="index.html#create">קודם יוצרים לי שיר</a>
+      </div>
+    </div>
+    <div class="studio-visual">
+      <img class="studio-photo" src="studio-singer.png" alt="זמר מקליט שירה באולפן מקצועי עם אוזניות ומיקרופון">
+    </div>
+  </header>
+
+  <section class="section" aria-labelledby="how-title">
+    <div class="section-head">
+      <span class="kicker">פשוט להגיע ולשיר</span>
+      <h2 id="how-title">איך זה <strong>עובד?</strong></h2>
+      <p>מתקדמים בקצב שלכם, משיר אישי לביצוע שהוא לגמרי שלכם.</p>
+    </div>
+    <div class="steps">
+      <article class="step"><div class="num">01</div><h3>בוחרים או יוצרים שיר</h3><p>מזמינים דרך SongMaster שיר אישי שמתאים לאירוע, לאדם או לסיפור שלכם.</p></article>
+      <article class="step"><div class="num">02</div><h3>מתאמים הקלטה</h3><p>משאירים פרטים וניצור קשר כדי לתאם את מועד ההקלטה ולספר על האפשרויות.</p></article>
+      <article class="step"><div class="num">03</div><h3>מגיעים ושרים</h3><p>נכנסים לאולפן, מקליטים את השיר בקול שלכם ויוצרים ביצוע אישי משלכם.</p></article>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:10px" aria-labelledby="why-title">
+    <div class="section-head">
+      <span class="kicker">לא רק שיר — חוויה</span>
+      <h2 id="why-title">מזכרת שאי אפשר <strong>לקנות בחנות</strong></h2>
+      <p>מתאים למי שרוצה להפתיע, להתרגש, או פשוט להגשים חלום קטן ולשמוע את עצמו בשיר.</p>
+    </div>
+    <div class="experience">
+      <div class="quote-panel"><div class="quote-mark">“</div><h3>תדמיינו את הרגע שבו כולם שומעים אתכם שרים את השיר שנכתב במיוחד בשבילכם.</h3><p>יום הולדת, יום נישואין, מתנה לאדם אהוב או חוויה אישית — הקול שלכם הופך לחלק מהסיפור.</p></div>
+      <div class="list-panel">
+        <h3>מה מחכה לכם?</h3>
+        <ul class="benefits">
+          <li><span class="check">✓</span><span>הזדמנות לבצע בעצמכם שיר אישי שנוצר עבורכם.</span></li>
+          <li><span class="check">✓</span><span>הקלטה באווירה מקצועית ונעימה, גם למי שאין לו ניסיון קודם.</span></li>
+          <li><span class="check">✓</span><span>ליווי והכוונה במהלך ההקלטה, בהתאם לצורך.</span></li>
+          <li><span class="check">✓</span><span>אפשרות לתאם עריכה ועיבוד של ההקלטה בהתאם למה שיידרש.</span></li>
+        </ul>
+        <div class="note-box">כל הקלטה מתואמת באופן אישי. פרטי השירות, משך ההקלטה והמחיר יימסרו בשיחת התיאום, בהתאם לצרכים שלכם.</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta" id="contact">
+    <span class="kicker">הקול שלכם. השיר שלכם.</span>
+    <h2>מוכנים להיכנס לאולפן?</h2>
+    <p>ספרו לנו איזה שיר תרצו להקליט, ונחזור אליכם כדי להכיר, לענות על שאלות ולתאם את הפרטים.</p>
+    <a class="btn primary" href="https://wa.me/972543915922?text=%D7%94%D7%99%D7%99%2C%20%D7%90%D7%A0%D7%99%20%D7%9E%D7%A2%D7%95%D7%A0%D7%99%D7%99%D7%9F%2F%D7%AA%20%D7%9C%D7%91%D7%A8%D7%A8%20%D7%A2%D7%9C%20%D7%94%D7%A7%D7%9C%D7%98%D7%AA%20%D7%A9%D7%99%D7%A8%20%D7%91%D7%90%D7%95%D7%9C%D7%A4%D7%9F." target="_blank" rel="noopener noreferrer">לפרטים ותיאום ב־WhatsApp</a>
+    <p class="cta-small">אפשר לפנות גם אם עדיין לא יצרתם שיר דרך SongMaster.</p>
+  </section>
+
+  <footer class="footer">SongMaster · כל אדם הוא סיפור. לכל סיפור מגיע שיר.</footer>
+</body>
+</html>
