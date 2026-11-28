@@ -469,6 +469,14 @@
               <button type="button" class="pill" data-value="דאנס / קצבי">דאנס / קצבי</button>
               <button type="button" class="pill" data-value="קולנועי / תזמורתי">קולנועי / תזמורתי</button>
               <button type="button" class="pill" data-value="ג׳אז">ג׳אז</button>
+              <button type="button" class="pill" data-value="סמבה">סמבה</button>
+              <button type="button" class="pill" data-value="לטיני">לטיני</button>
+              <button type="button" class="pill" data-value="בוסה נובה">בוסה נובה</button>
+            </div>
+            <div class="field" style="margin-top:22px;margin-bottom:0">
+              <label for="style-description">תיאור הסגנון המוזיקלי (לא חובה)</label>
+              <textarea id="style-description" rows="3" style="min-height:90px" placeholder="לדוגמה: סמבה ברזילאית קצבית, עם כלי הקשה וגיטרות; או שילוב של לטיני וג׳אז באווירה רומנטית..."></textarea>
+              <small>אפשר לתאר מקצב, אווירה, כלים או שילוב של כמה סגנונות.</small>
             </div>
           </div>
 
@@ -566,6 +574,7 @@
         'בקשה ליצירת שיר אישי',
         'אירוע: '+selections.event,
         'סגנון מוזיקלי: '+selections.style,
+        'תיאור סגנון נוסף: '+(value('style-description')||'לא צוין'),
         'ביצוע: '+selections.voice,
         'אווירה: '+selections.mood,
         'אופן מסירת התוכן: '+selections.writing,
