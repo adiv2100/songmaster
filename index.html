@@ -246,15 +246,15 @@
       color:#fff;font-weight:500;box-shadow:0 0 0 1px var(--purple-2);
     }
 
-    textarea,input[type=text]{
+    textarea,input[type=text],input[type=email]{
       width:100%;border:1px solid var(--line);border-radius:var(--radius);
-      padding:16px 18px;background:rgba(14,10,26,.5);color:var(--silver);
-      outline:none;resize:vertical;font-weight:300;
+      padding:16px 18px;background:#f4f1fb;color:#211a32;
+      outline:none;resize:vertical;font-weight:500;
       transition:border-color .25s,box-shadow .25s,background .25s;
     }
-    textarea::placeholder,input[type=text]::placeholder{color:var(--silver-3)}
-    textarea:focus,input[type=text]:focus{
-      border-color:var(--purple-2);background:rgba(14,10,26,.7);
+    textarea::placeholder,input[type=text]::placeholder,input[type=email]::placeholder{color:#625b70;opacity:1}
+    textarea:focus,input[type=text]:focus,input[type=email]:focus{
+      border-color:var(--purple-2);background:#ffffff;color:#211a32;
       box-shadow:0 0 0 3px rgba(139,122,224,.15);
     }
     textarea{min-height:150px;line-height:1.7}
@@ -525,8 +525,8 @@
               <input id="dedication" type="text" placeholder="למי מוקדש השיר?">
             </div>
             <div class="field">
-              <label for="contact">איך נוכל לחזור אליכם? <span class="hint">לא חובה בשלב ההדגמה</span></label>
-              <input id="contact" type="text" placeholder="טלפון או כתובת אימייל">
+              <label for="contact">כתובת אימייל <span style="color:#ff4d6d;font-weight:700" aria-hidden="true">*</span></label>
+              <input id="contact" type="email" placeholder="name@example.com" autocomplete="email" required aria-required="true">
             </div>
           </div>
 
@@ -569,6 +569,18 @@
     });
     function value(id){return document.getElementById(id).value.trim()}
     function makeRequest(){
+      const email=value('contact');
+      const emailField=document.getElementById('contact');
+      if(!email){
+        alert('חסרה כתובת אימייל. נא למלא את השדה המסומן בכוכבית.');
+        emailField.focus();
+        return;
+      }
+      if(!emailField.checkValidity()){
+        alert('כתובת האימייל אינה תקינה. נא לבדוק ולנסות שוב.');
+        emailField.focus();
+        return;
+      }
       const content=selections.writing==='מילים מוכנות'?value('lyrics'):value('story');
       if(!content){alert(selections.writing==='מילים מוכנות'?'נא להוסיף את מילות השיר.':'נשמח שתספרו לנו קצת על האדם או על האירוע.');return;}
       const lines=[
@@ -581,7 +593,7 @@
         'אופן מסירת התוכן: '+selections.writing,
         'שם בעל/ת השמחה: '+(value('dedication')||'לא צוין'),
         (selections.writing==='מילים מוכנות'?'מילות השיר: ':'תיאור וסיפור: ')+content,
-        'פרטי קשר: '+(value('contact')||'לא נמסרו'),
+        'כתובת אימייל למשלוח השיר: '+email,
         'שפת השיר: עברית'
       ];
       document.getElementById('summary-content').innerHTML=lines.map(line=>'<p>'+escapeHtml(line)+'</p>').join('');
