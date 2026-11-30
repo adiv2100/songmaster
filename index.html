@@ -4,8 +4,14 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0e0a1a">
-  <meta name="description" content="שיר אישי ומקורי בעברית לכל אירוע — בוחרים סגנון, מספרים את הסיפור ויוצרים מזכרת מרגשת.">
-  <title>שיר לכל אירוע | כל סיפור הופך לשיר</title>
+  <meta name="description" content="יוצרים שיר אישי ומקורי בעברית לכל אירוע: יום הולדת, בר מצווה, בת מצווה, חתונה ויום נישואין. בוחרים סגנון מוזיקלי והופכים סיפור אישי למתנה מרגשת.">
+  <meta name="robots" content="index, follow">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="he_IL">
+  <meta property="og:site_name" content="MeloGift">
+  <meta property="og:title" content="שיר אישי לכל אירוע בעברית | MeloGift">
+  <meta property="og:description" content="כל סיפור הופך לשיר — שיר אישי ומקורי בעברית ליום הולדת, בר או בת מצווה, חתונה ויום נישואין.">
+  <title>שיר אישי לכל אירוע בעברית | MeloGift</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@200;300;400;500;700;900&display=swap" rel="stylesheet">
@@ -258,13 +264,15 @@
 
     textarea,input[type=text],input[type=email]{
       width:100%;border:1px solid var(--line);border-radius:var(--radius);
-      padding:16px 18px;background:#f4f1fb;color:#211a32;
-      outline:none;resize:vertical;font-weight:500;
+      padding:16px 18px;background:rgba(14,10,26,.78);color:var(--silver);
+      outline:none;resize:vertical;font-weight:500;caret-color:var(--purple-2);
       transition:border-color .25s,box-shadow .25s,background .25s;
     }
-    textarea::placeholder,input[type=text]::placeholder,input[type=email]::placeholder{color:#625b70;opacity:1}
+    textarea::placeholder,input[type=text]::placeholder,input[type=email]::placeholder{
+      color:var(--silver-3);opacity:1
+    }
     textarea:focus,input[type=text]:focus,input[type=email]:focus{
-      border-color:var(--purple-2);background:#ffffff;color:#211a32;
+      border-color:var(--purple-2);background:rgba(14,10,26,.92);color:var(--silver);
       box-shadow:0 0 0 3px rgba(139,122,224,.15);
     }
     textarea{min-height:150px;line-height:1.7}
