@@ -736,12 +736,23 @@
     }
     function escapeHtml(str){return str.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
     document.getElementById('prepare').addEventListener('click',makeRequest);
+
+    // Google Ads conversion: WhatsApp request submission
+    function gtag_report_conversion(url){
+      gtag('event','conversion',{
+        'send_to':'AW-833768978/fR7HCL3OisYdEJKcyY0D'
+      });
+      // Keep the existing behavior: open WhatsApp in a new tab.
+      window.open(url,'_blank','noopener,noreferrer');
+      return false;
+    }
+
     document.getElementById('send-whatsapp').addEventListener('click',function(){
       const request=this.dataset.request||'';
       if(!request){alert('קודם יש להכין את פרטי השיר.');return;}
       const phone='972543915922';
       const url='https://wa.me/'+phone+'?text='+encodeURIComponent(request);
-      window.open(url,'_blank','noopener,noreferrer');
+      gtag_report_conversion(url);
     });
     document.getElementById('copy').addEventListener('click',async function(){
       const text=this.dataset.request||'';
