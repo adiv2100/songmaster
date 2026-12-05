@@ -4,6 +4,94 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0e0a1a">
+
+  <style>
+    /* שבת: הסתרת האתר והצגת מסך סגור */
+    html.shabbat-closed body > :not(#shabbat-screen) {
+      display: none !important;
+    }
+    #shabbat-screen {
+      display: none;
+      min-height: 100vh;
+      padding: 32px 20px;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      background:
+        radial-gradient(900px 600px at 50% 15%, rgba(139,122,224,.20), transparent 65%),
+        #0e0a1a;
+      color: #d8d4e8;
+      font-family: "Heebo", Arial, sans-serif;
+    }
+    html.shabbat-closed #shabbat-screen {
+      display: flex;
+    }
+    #shabbat-screen .shabbat-card {
+      width: min(560px, 100%);
+      padding: 48px 30px;
+      border: 1px solid rgba(216,212,232,.22);
+      border-radius: 18px;
+      background: rgba(28,21,53,.72);
+      box-shadow: 0 24px 80px rgba(0,0,0,.35);
+    }
+    #shabbat-screen .shabbat-symbol {
+      font-size: 42px;
+      color: #b8a9f0;
+      margin-bottom: 12px;
+    }
+    #shabbat-screen h1 {
+      margin: 0 0 16px;
+      font-size: clamp(30px, 6vw, 46px);
+      font-weight: 500;
+      letter-spacing: 0;
+      line-height: 1.2;
+      color: #f0ecff;
+    }
+    #shabbat-screen p {
+      margin: 8px 0;
+      color: #c4bfd8;
+      font-size: 17px;
+      line-height: 1.8;
+    }
+    #shabbat-screen .shabbat-return {
+      margin-top: 24px;
+      color: #b8a9f0;
+      font-weight: 500;
+    }
+  </style>
+  <script>
+    (function () {
+      // שעות לפי שעון ישראל: חורף 16:00–19:00, קיץ שעה מאוחר יותר.
+      const now = new Date();
+      const parts = new Intl.DateTimeFormat('en-GB', {
+        timeZone: 'Asia/Jerusalem',
+        weekday: 'short',
+        hour: '2-digit',
+        minute: '2-digit',
+        hourCycle: 'h23',
+        timeZoneName: 'shortOffset'
+      }).formatToParts(now);
+
+      const get = type => parts.find(part => part.type === type)?.value || '';
+      const weekday = get('weekday');
+      const hour = Number(get('hour'));
+      const minute = Number(get('minute'));
+      const time = hour * 60 + minute;
+      const offset = get('timeZoneName');
+      const isSummerTime = /GMT\\+3|UTC\\+3/.test(offset);
+      const fridayClose = (isSummerTime ? 17 : 16) * 60;
+      const saturdayOpen = (isSummerTime ? 20 : 19) * 60;
+
+      const isClosed =
+        (weekday === 'Fri' && time >= fridayClose) ||
+        (weekday === 'Sat' && time < saturdayOpen);
+
+      if (isClosed) {
+        document.documentElement.classList.add('shabbat-closed');
+      }
+    })();
+  </script>
+
   <meta name="description" content="יוצרים שיר אישי ומקורי בעברית לכל אירוע: יום הולדת, בר מצווה, בת מצווה, חתונה ויום נישואין. בוחרים סגנון מוזיקלי והופכים סיפור אישי למתנה מרגשת.">
   <meta name="robots" content="index, follow">
   <meta property="og:type" content="website">
@@ -391,7 +479,18 @@
 
   </style>
 </head>
+
 <body>
+  <section id="shabbat-screen" lang="he" dir="rtl" aria-label="האתר סגור לכבוד שבת">
+    <div class="shabbat-card">
+      <div class="shabbat-symbol" aria-hidden="true">✦</div>
+      <h1>שבת שלום</h1>
+      <p>תודה שביקרתם ב-MeloGift.</p>
+      <p>האתר סגור כעת לכבוד שבת.</p>
+      <p class="shabbat-return">נשוב לפעילות במוצאי שבת.</p>
+    </div>
+  </section>
+
 
   <nav class="site-nav" aria-label="ניווט ראשי">
     <a class="site-brand" href="index.html">MeloGift</a>
