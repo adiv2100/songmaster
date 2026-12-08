@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+  <!-- Google tag (gtag.js) - Google Ads -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=AW-833768978"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'AW-833768978');
+  </script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0e0a1a">
+  <meta name="description" content="נעים להכיר, אני Naor – מוזיקאי, יוצר ומפיק מוזיקלי עם קרוב לעשור של ניסיון בהפקה, יצירה ועבודה עם אמנים.">
+  <meta name="robots" content="index, follow">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="he_IL">
+  <meta property="og:site_name" content="MeloGift">
+  <meta property="og:title" content="אודות Naor | MeloGift">
+  <meta property="og:description" content="מוזיקאי, יוצר ומפיק מוזיקלי. הכירו את Naor ואת הדרך שמאחורי MeloGift.">
+  <title>אודות Naor – מוזיקאי, יוצר ומפיק מוזיקלי | MeloGift</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@200;300;400;500;700;900&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#0e0a1a; --bg-2:#15102a; --bg-3:#1c1535;
+      --silver:#d8d4e8; --silver-2:#a8a2c0; --silver-3:#6f6a88;
+      --purple:#8b7ae0; --purple-2:#b8a9f0; --purple-deep:#5b4b9e;
+      --line:rgba(216,212,232,.14); --line-strong:rgba(216,212,232,.28);
+      --radius:14px; --ease:cubic-bezier(.22,.61,.36,1);
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{
+      margin:0; min-height:100vh; color:var(--silver);
+      font-family:"Heebo",Arial,sans-serif; line-height:1.65;
+      -webkit-font-smoothing:antialiased;
+      background:
+        radial-gradient(1000px 600px at 80% -10%, rgba(139,122,224,.18), transparent 55%),
+        radial-gradient(800px 500px at 0% 10%, rgba(91,75,158,.15), transparent 50%),
+        var(--bg);
+      background-attachment:fixed;
+    }
+    a{color:inherit}
+    :focus-visible{outline:2px solid var(--purple-2);outline-offset:3px;border-radius:6px}
+    .site-nav{
+      position:relative; z-index:5; width:min(1200px,90%); margin:auto;
+      padding:22px 0; display:flex; align-items:center; justify-content:space-between; gap:18px;
+    }
+    .site-brand{color:#f0ecff;text-decoration:none;font-weight:800;font-size:20px;letter-spacing:-.4px}
+    .site-nav-links{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+    .site-nav-links a{
+      color:#d8bd82;text-decoration:none;font-size:13px;padding:8px 14px;
+      border:1px solid transparent;border-radius:999px;transition:all .25s var(--ease)
+    }
+    .site-nav-links a:hover,.site-nav-links a.active{
+      color:#f3dfb2;border-color:rgba(216,189,130,.38);background:rgba(216,189,130,.08)
+    }
+    .about-hero{
+      width:min(1000px,90%); margin:0 auto; padding:76px 0 100px;
+      position:relative;
+    }
+    .eyebrow{
+      display:inline-flex;align-items:center;gap:12px;color:var(--silver-2);
+      font-size:12px;letter-spacing:3px;font-weight:500;text-transform:uppercase;
+    }
+    .eyebrow:before{content:"";width:40px;height:1px;background:linear-gradient(90deg,transparent,var(--silver-2))}
+    h1{
+      margin:22px 0 14px;font-size:clamp(44px,8vw,78px);line-height:1.05;
+      font-weight:200;letter-spacing:-2px;color:#f0ecff;
+    }
+    h1 strong{
+      font-weight:900;background:linear-gradient(135deg,#f0ecff 0%,var(--purple-2) 48%,var(--purple) 100%);
+      -webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:transparent;
+    }
+    .subtitle{margin:0 0 42px;color:var(--purple-2);font-size:18px;font-weight:300}
+    .about-card{
+      position:relative; overflow:hidden; padding:clamp(28px,5vw,58px);
+      border:1px solid var(--line-strong);border-radius:18px;
+      background:linear-gradient(135deg,rgba(28,21,53,.82),rgba(21,16,42,.72));
+      box-shadow:0 30px 90px rgba(0,0,0,.28),inset 0 1px 0 rgba(255,255,255,.04);
+    }
+    .about-card:before{
+      content:"";position:absolute;top:0;right:8%;left:8%;height:1px;
+      background:linear-gradient(90deg,transparent,var(--purple-2),transparent);
+    }
+    .about-layout{display:grid;grid-template-columns:minmax(190px,270px) minmax(0,1fr);gap:34px;align-items:start}
+    .about-photo{display:block;width:100%;aspect-ratio:3/4;object-fit:cover;object-position:center 25%;border-radius:16px;border:1px solid rgba(184,169,240,.38);box-shadow:0 18px 55px rgba(0,0,0,.35)}
+    .about-copy{max-width:790px;margin:auto}
+    .about-copy p{
+      margin:0 0 23px;color:var(--silver-2);font-size:17px;font-weight:300;line-height:2;
+    }
+    .about-copy p:first-child{color:#f0ecff;font-size:20px;font-weight:400}
+    .about-copy p:last-child{margin-bottom:0}
+    .signature{
+      display:flex;align-items:center;gap:16px;margin-top:38px;padding-top:26px;
+      border-top:1px solid var(--line);color:var(--purple-2);
+    }
+    .signature-mark{
+      width:48px;height:48px;display:grid;place-items:center;border-radius:50%;
+      border:1px solid var(--line-strong);background:rgba(139,122,224,.12);font-size:22px;
+    }
+    .signature strong{display:block;color:#fff;font-size:17px;font-weight:700}
+    .signature span{display:block;color:var(--silver-3);font-size:13px;font-weight:300}
+    .cta-row{display:flex;justify-content:center;margin-top:38px}
+    .btn{
+      display:inline-flex;align-items:center;justify-content:center;gap:10px;
+      padding:14px 27px;border-radius:var(--radius);text-decoration:none;
+      background:linear-gradient(135deg,#f0ecff,var(--purple-2) 50%,var(--purple));
+      color:#1a1230;font-size:14px;font-weight:700;
+      box-shadow:0 8px 30px rgba(139,122,224,.28);transition:all .3s var(--ease);
+    }
+    .btn:hover{transform:translateY(-2px);box-shadow:0 14px 40px rgba(139,122,224,.4)}
+    .btn-secondary{
+      border:1px solid var(--line-strong);
+      background:rgba(216,212,232,.045);
+      color:var(--silver);
+      box-shadow:none;
+    }
+    .btn-secondary:hover{
+      border-color:var(--purple-2);
+      background:rgba(139,122,224,.10);
+      box-shadow:0 10px 28px rgba(0,0,0,.18);
+    }
+    @media(max-width:560px){
+      .cta-row{flex-direction:column;align-items:stretch}
+      .cta-row .btn{width:100%}
+    }
+    .footer{padding:48px 5%;text-align:center;border-top:1px solid var(--line);background:rgba(14,10,26,.5)}
+    .footer strong{display:inline-block;color:#fff;font-size:22px;font-weight:800;letter-spacing:-.5px;margin-bottom:10px}
+    .footer p{margin:0;font-size:13px;color:var(--silver-3);font-weight:300;letter-spacing:.5px}
+    @media(max-width:760px){.about-layout{grid-template-columns:1fr}.about-photo{width:min(270px,80%);margin:0 auto 8px}}
+    @media(max-width:560px){
+      .site-nav{align-items:flex-start;padding-top:16px}
+      .site-brand{font-size:17px}
+      .site-nav-links{gap:2px}
+      .site-nav-links a{font-size:12px;padding:7px 9px}
+      .about-hero{padding:48px 0 70px}
+      .about-copy p{font-size:16px;line-height:1.9}
+    }
+    @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+  
+    /* Navigation alignment and readability */
+    .site-nav{direction:ltr}
+    .site-brand{font-size:26px}
+    .site-nav-links{direction:rtl;gap:12px}
+    .site-nav-links a{font-size:15px;padding:9px 16px}
+    @media(max-width:560px){
+      .site-brand{font-size:21px}
+      .site-nav-links{gap:3px}
+      .site-nav-links a{font-size:13px;padding:7px 10px}
+    }
+  </style>
+  <script>
+    (function () {
+      // שעות לפי שעון ישראל: חורף 16:00–19:00, קיץ שעה מאוחר יותר.
+      const now = new Date();
+      const parts = new Intl.DateTimeFormat('en-GB', {
+        timeZone: 'Asia/Jerusalem', weekday: 'short', hour: '2-digit',
+        minute: '2-digit', hourCycle: 'h23', timeZoneName: 'shortOffset'
+      }).formatToParts(now);
+      const get = type => parts.find(part => part.type === type)?.value || '';
+      const weekday = get('weekday');
+      const time = Number(get('hour')) * 60 + Number(get('minute'));
+      const isSummerTime = /GMT\\+3|UTC\\+3/.test(get('timeZoneName'));
+      const fridayClose = (isSummerTime ? 17 : 16) * 60;
+      const saturdayOpen = (isSummerTime ? 20 : 19) * 60;
+      if ((weekday === 'Fri' && time >= fridayClose) || (weekday === 'Sat' && time < saturdayOpen)) {
+        document.documentElement.classList.add('shabbat-closed');
+      }
+    })();
+  </script>
+  <style>
+    html.shabbat-closed body > :not(#shabbat-screen){display:none!important}
+    #shabbat-screen{
+      display:none;min-height:100vh;padding:32px 20px;align-items:center;justify-content:center;
+      text-align:center;background:radial-gradient(900px 600px at 50% 15%,rgba(139,122,224,.20),transparent 65%),#0e0a1a;
+      color:#d8d4e8;font-family:"Heebo",Arial,sans-serif;
+    }
+    html.shabbat-closed #shabbat-screen{display:flex}
+    #shabbat-screen .shabbat-card{
+      width:min(560px,100%);padding:48px 30px;border:1px solid rgba(216,212,232,.22);
+      border-radius:18px;background:rgba(28,21,53,.72);box-shadow:0 24px 80px rgba(0,0,0,.35);
+    }
+    #shabbat-screen .shabbat-symbol{font-size:42px;color:#b8a9f0;margin-bottom:12px}
+    #shabbat-screen h1{margin:0 0 16px;font-size:clamp(30px,6vw,46px);font-weight:500;letter-spacing:0;line-height:1.2;color:#f0ecff}
+    #shabbat-screen p{margin:8px 0;color:#c4bfd8;font-size:17px;line-height:1.8}
+    #shabbat-screen .shabbat-return{margin-top:24px;color:#b8a9f0;font-weight:500}
+  </style>
+</head>
+<body>
+  <section id="shabbat-screen" lang="he" dir="rtl" aria-label="האתר סגור לכבוד שבת">
+    <div class="shabbat-card">
+      <div class="shabbat-symbol" aria-hidden="true">✦</div>
+      <h1>שבת שלום</h1>
+      <p>תודה שביקרתם ב-MeloGift.</p>
+      <p>האתר סגור כעת לכבוד שבת.</p>
+      <p class="shabbat-return">נשוב לפעילות במוצאי שבת.</p>
+    </div>
+  </section>
+
+  <nav class="site-nav" aria-label="ניווט ראשי">
+    <a class="site-brand" href="index.html">MeloGift</a>
+    <div class="site-nav-links">
+      <a href="index.html">יצירת שיר</a>
+      <a href="works.html">עבודות לדוגמה</a>
+      <a href="studio.html">הקלטה באולפן</a>
+      <a href="about.html" class="active" aria-current="page">אודות</a>
+    </div>
+  </nav>
+
+  <main>
+    <section class="about-hero">
+      <span class="eyebrow">מאחורי המוזיקה · הסיפור של היוצר</span>
+      <h1>נעים להכיר,<br><strong>אני Naor.</strong></h1>
+      <p class="subtitle">מוזיקאי · יוצר · מפיק מוזיקלי</p>
+
+      <article class="about-card">
+        <div class="about-layout">
+          <img class="about-photo" src="naoravni.webp" alt="Naor, מוזיקאי, יוצר ומפיק מוזיקלי">
+          <div class="about-copy">
+          <p>נעים להכיר, אני Naor – מוזיקאי, יוצר ומפיק מוזיקלי עם ניסיון של קרוב לעשור בתעשיית המוזיקה.</p>
+
+          <p>במהלך השנים צברתי ניסיון עשיר בהפקה מוזיקלית, בעבודה עם זמרים ואמנים ובהפקת שירים מקוריים וקאברים במגוון סגנונות מוזיקליים.</p>
+
+          <p>לצד עבודתי כמפיק, אני גם מלמד הפקה מוזיקלית בשיעורים פרטיים, מלווה יוצרים בתהליכי העבודה שלהם ומעביר מהידע והניסיון שצברתי לאורך השנים.</p>
+
+          <p>המוזיקה היא חלק בלתי נפרד ממני גם כאמן ויוצר. אני גיטריסט, קלידן וזמר, כותב ומלחין שירים, ויוצר ומפיק מוזיקה מקורית גם עבור הפרויקטים האישיים שלי.</p>
+
+          <p>השילוב בין הניסיון המעשי באולפן, ההיכרות עם מגוון כלי נגינה וההבנה של תהליכי היצירה המוזיקלית מאפשרים לי לגשת לכל פרויקט מתוך ראייה מוזיקלית רחבה – החל מהרעיון הראשוני ועד לתוצאה הסופית.</p>
+
+          <p>עבורי, מוזיקה היא שילוב של מקצועיות, יצירתיות ורגש, והשאיפה שלי בכל יצירה היא להעניק לה את האופי והייחודיות שלה.</p>
+
+          <div class="signature">
+            <div class="signature-mark" aria-hidden="true">♪</div>
+            <div><strong>Naor</strong><span>מוזיקה שנוצרת מתוך אהבה ליצירה</span></div>
+          </div>
+          </div>
+        </div>
+      </article>
+
+      <div class="cta-row" style="gap:14px;flex-wrap:wrap">
+        <a class="btn" href="index.html#create">בואו ליצור את השיר שלכם ←</a>
+        <a class="btn btn-secondary" href="works.html">להאזנה לעבודות אולפן לדוגמה ♫</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <strong>MeloGift</strong>
+    <p>כל אדם הוא סיפור. לכל סיפור מגיע שיר. · יצירה בעברית מכל הלב</p>
+  </footer>
+
+  <!-- Default Statcounter code for melogift
+  https://www.melogift.co.il/ -->
+  <script>
+    var sc_project=13375970;
+    var sc_invisible=1;
+    var sc_security="45746c2d";
+  </script>
+  <script src="https://www.statcounter.com/counter/counter.js" async></script>
+  <noscript><div class="statcounter"><a title="hit counter" href="https://statcounter.com/" target="_blank"><img class="statcounter" src="https://c.statcounter.com/13375970/0/45746c2d/1/" alt="hit counter" referrerpolicy="no-referrer-when-downgrade"></a></div></noscript>
+</body>
+</html>

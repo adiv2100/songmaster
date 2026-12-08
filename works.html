@@ -27,7 +27,7 @@
       background-attachment:fixed;
     }
     a{color:inherit}
-    .nav{width:min(1120px,90%);margin:auto;padding:22px 0;display:flex;justify-content:space-between;align-items:center;gap:16px}
+    .nav{width:min(1200px,90%);margin:auto;padding:22px 0;display:flex;justify-content:space-between;align-items:center;gap:16px}
     .brand{font-size:20px;font-weight:900;color:#f0ecff;text-decoration:none}
     .nav-links{display:flex;gap:8px;flex-wrap:wrap}
     .nav-links a{font-size:13px;color:#d8bd82;text-decoration:none;padding:8px 14px;border:1px solid transparent;border-radius:999px;transition:all .25s var(--ease)}
@@ -74,6 +74,17 @@
     .btn:hover{transform:translateY(-2px)}
     footer{text-align:center;padding:28px 5%;border-top:1px solid var(--line);color:var(--silver-3);font-size:13px}
     @media(max-width:720px){.wrap{padding-top:38px}.card-body{grid-template-columns:1fr;padding:18px}.card-top{padding:22px 18px}.detail{grid-template-columns:95px 1fr}.nav{align-items:flex-start}.brand{font-size:17px}}
+  
+    /* Navigation alignment and readability */
+    .nav{direction:ltr}
+    .brand{font-size:26px}
+    .nav-links{direction:rtl;gap:12px}
+    .nav-links a{font-size:15px;padding:9px 16px}
+    @media(max-width:560px){
+      .brand{font-size:21px}
+      .nav-links{gap:3px}
+      .nav-links a{font-size:13px;padding:7px 10px}
+    }
   </style>
 </head>
 <body>
@@ -83,6 +94,7 @@
       <a href="index.html">יצירת שיר</a>
       <a href="works.html" class="active">עבודות לדוגמה</a>
       <a href="studio.html">הקלטה באולפן</a>
+      <a href="about.html">אודות</a>
     </div>
   </nav>
 
@@ -174,46 +186,7 @@
     </article>
 
 
-    <article class="work-card" style="margin-top:32px">
-      <header class="card-top">
-        <div>
-          <span class="tag">יום נישואין · ים תיכוני מרגש</span>
-          <h2>עוד יום איתך</h2>
-          <div class="subtitle">שיר אהבה זוגי ליום נישואין, עם ניחוח ים תיכוני</div>
-        </div>
-        <span class="sample-label">עבודה לדוגמה – שיר מקורי</span>
-      </header>
-
-      <div class="card-body">
-        <section class="panel" aria-labelledby="request-title-anniversary">
-          <h3 id="request-title-anniversary">01 · הבקשה המקורית</h3>
-          <dl class="details">
-            <div class="detail"><dt>אירוע</dt><dd>יום נישואין</dd></div>
-            <div class="detail"><dt>סגנון מוזיקלי</dt><dd>ים תיכוני מרגש</dd></div>
-            <div class="detail"><dt>ביצוע</dt><dd>דואט – זמר וזמרת</dd></div>
-            <div class="detail"><dt>אווירה</dt><dd>רומנטית, חמה ומרגשת</dd></div>
-            <div class="detail"><dt>נושא</dt><dd>אהבה שנמשכת לאורך השנים</dd></div>
-          </dl>
-          <p class="story"><strong>תיאור הבקשה:</strong> שיר אהבה ליום נישואין שמספר על הדרך המשותפת, הזיכרונות, הרגעים הקטנים והבחירה להמשיך לאהוב זה את זו בכל יום מחדש. הסגנון המבוקש הוא ים תיכוני מרגש, בביצוע דואט של גבר ואישה.</p>
-        </section>
-
-        <section class="panel" aria-labelledby="song-title-anniversary">
-          <h3 id="song-title-anniversary">02 · השיר שהופק</h3>
-          <div class="song-art" role="img" aria-label="עטיפת הדגמה מופשטת בגווני סגול">
-            <div><div class="note">♫</div><div class="art-caption">MeloGift · ANOTHER DAY WITH YOU</div></div>
-          </div>
-          <p class="song-title">עוד יום איתך</p>
-          <div class="song-meta">שיר אישי · עברית · דואט</div>
-          <div class="audio-player">
-            <audio controls preload="metadata" aria-label="השיר עוד יום איתך">
-              <source src="onemorday.mp3" type="audio/mpeg">
-              הדפדפן שלך אינו תומך בניגון אודיו.
-            </audio>
-            <div class="audio-caption">להאזנה לשיר המלא</div>
-          </div>
-        </section>
-      </div>
-    </article>
+    
 
 
     <article class="work-card" style="margin-top:32px">
@@ -252,6 +225,84 @@
               הדפדפן שלך אינו תומך בניגון אודיו.
             </audio>
             <div class="audio-caption">להאזנה לשיר המלא</div>
+          </div>
+        </section>
+      </div>
+    </article>
+
+
+    <article class="work-card" style="margin-top:32px">
+      <header class="card-top">
+        <div>
+          <span class="tag">הפקה מוזיקלית · הקלטת אולפן</span>
+          <h2>כמו כל יום</h2>
+          <div class="subtitle">רפאל · ביצוע והפקה מוזיקלית</div>
+        </div>
+        <span class="sample-label">הקלטת אולפן</span>
+      </header>
+      <div class="card-body">
+        <section class="panel" style="grid-column:1/-1" aria-label="האזנה לשיר כמו כל יום">
+          <h3>השיר שהופק</h3>
+          <p class="song-title">כמו כל יום</p>
+          <div class="song-meta">רפאל · הקלטת אולפן</div>
+          <div class="audio-player">
+            <audio controls preload="metadata" aria-label="השיר כמו כל יום">
+              <source src="רפאל - כמו כל יום.mp3" type="audio/mpeg">
+              הדפדפן שלך אינו תומך בניגון אודיו.
+            </audio>
+            <div class="audio-caption">להאזנה להקלטה</div>
+          </div>
+        </section>
+      </div>
+    </article>
+
+    <article class="work-card" style="margin-top:32px">
+      <header class="card-top">
+        <div>
+          <span class="tag">הפקה מוזיקלית · הקלטת אולפן</span>
+          <h2>מאור עולם חדש</h2>
+          <div class="subtitle">הקלטת אולפן · הפקה מוזיקלית</div>
+        </div>
+        <span class="sample-label">הקלטת אולפן</span>
+      </header>
+      <div class="card-body">
+        <section class="panel" style="grid-column:1/-1" aria-label="האזנה לשיר מאור עולם חדש">
+          <h3>השיר שהופק</h3>
+          <p class="song-title">מאור עולם חדש</p>
+          <div class="song-meta">הקלטת אולפן</div>
+          <div class="audio-player">
+            <audio controls preload="metadata" aria-label="השיר מאור עולם חדש">
+              <source src="מאור עולם חדש.mp3" type="audio/mpeg">
+              הדפדפן שלך אינו תומך בניגון אודיו.
+            </audio>
+            <div class="audio-caption">להאזנה להקלטה</div>
+          </div>
+        </section>
+      </div>
+    </article>
+\n    <article class="work-card" style="margin-top:32px">
+      <header class="card-top">
+        <div>
+          <span class="tag">הקלטת אולפן</span>
+          <h2>מפה לשם</h2>
+          <div class="subtitle">הקלטת אולפן נוספת מתוך תיק העבודות</div>
+        </div>
+        <span class="sample-label">הקלטה · Naor</span>
+      </header>
+      <div class="card-body">
+        <section class="panel" style="grid-column:1/-1" aria-labelledby="song-title-mipo">
+          <h3 id="song-title-mipo">ההקלטה</h3>
+          <div class="song-art" role="img" aria-label="עטיפת הקלטה מופשטת בגווני סגול">
+            <div><div class="note">♫</div><div class="art-caption">MeloGift · STUDIO RECORDING</div></div>
+          </div>
+          <p class="song-title">מפה לשם</p>
+          <div class="song-meta">הקלטת אולפן · עברית</div>
+          <div class="audio-player">
+            <audio controls preload="metadata" aria-label="ההקלטה מפה לשם">
+              <source src="mipo-lesham.mp3" type="audio/mpeg">
+              הדפדפן שלך אינו תומך בניגון אודיו.
+            </audio>
+            <div class="audio-caption">להאזנה להקלטה</div>
           </div>
         </section>
       </div>
